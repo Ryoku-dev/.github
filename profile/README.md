@@ -66,36 +66,14 @@
       <td><a href="https://github.com/ryoku-dev/ryomanager">Ryomanager</a></td>
       <td>Ryoku native task manager.</td>
     </tr>
-  </tbody>
-</table>
-
-
-# Ryoku on NixOS
-
-<table align="center">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Purpose</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/ryoku-dev/ryoku-on-nixos">Ryoku NixOS</a></td>
-      <td>The distribution, desktop, installer, and system definition.</td>
+      <td><a href="https://github.com/ryoku-dev/ryoku-on-nixos">Ryoku on NixOS</a></td>
+      <td>The official port of Ryoku to NixOS</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/ryoku-dev/RyotunesNix">Ryotunes for NixOS</a></td>
-      <td>The Ryoku music application.</td>
+      <td><a href="https://github.com/ryoku-dev/nixos-documentation">Ryoku NixOS Docs</a></td>
+      <td>Official documentation for the Ryoku on NixOS project</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/ryoku-dev/ryomarket">NixOS Docs</a></td>
-      <td>Ryoku marketplace for Ryoku apps, flakes, flatpaks and nixpkgs.</td>
-    </tr>
-     <tr>
-      <td><a href="https://github.com/ryoku-dev/NixOS-Documentation">NixOS Docs</a></td>
-      <td>In depth documentation about the Ryoku-on-NixOS project</td>
-    </tr>
   </tbody>
 </table>
 
