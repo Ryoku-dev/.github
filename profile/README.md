@@ -51,12 +51,12 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/ryoku-dev/ryoku-arch">Ryoku</a></td>
+      <td><a href="https://github.com/ryoku-dev/ryoku">Ryoku</a></td>
       <td>The distribution, desktop, installer, and system definition.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/ryoku-dev/ryotunes">Ryotunes</a></td>
-      <td>The Ryoku music application.</td>
+      <td><a href="https://github.com/ryoku-dev/ryoku-on-nixos">Ryoku on NixOS</a></td>
+         <td>The official port of Ryoku to NixOS</td>
     </tr>
     <tr>
       <td><a href="https://github.com/ryoku-dev/ryostore">Ryostore</a></td>
@@ -66,8 +66,8 @@
       <td><a href="https://github.com/ryoku-dev/ryomanager">Ryomanager</a></td>
       <td>Ryoku native task manager.</td>
     </tr>
-      <td><a href="https://github.com/ryoku-dev/ryoku-on-nixos">Ryoku on NixOS</a></td>
-      <td>The official port of Ryoku to NixOS</td>
+      <td><a href="https://github.com/ryoku-dev/ryotunes">Ryotunes</a></td>
+      <td>The native Ryoku music application</td>
     </tr>
     <tr>
       <td><a href="https://github.com/ryoku-dev/nixos-documentation">Ryoku NixOS Docs</a></td>
