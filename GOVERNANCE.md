@@ -4,7 +4,7 @@ Ryoku is a founder-led, community-first open-source passion project. This docume
 
 ## Direction and participation
 
-[neur0map](https://github.com/neur0map) is the creator and lead developer of Ryoku and has the final word on the projects maintained here. Contributors help shape priorities through discussion, testing, documentation, design, and code. Maintainers may be given responsibility for specific repositories or subsystems; that responsibility should be recorded in the relevant repository.
+[neur0map](https://github.com/neur0map) is the creator, owner and lead developer of Ryoku, makes and maintains its Arch, CachyOS, Void and Fedora versions, and has the final word on the projects maintained here. Contributors help shape priorities through discussion, testing, documentation, design, and code. Maintainers may be given responsibility for specific repositories or subsystems; that responsibility should be recorded in the relevant repository.
 
 Decisions consider usefulness, coherence with Ryoku's design, security, licensing, available knowledge, and the ability to maintain the result. Community participation does not guarantee that every proposed feature will be included. Explain substantial decisions and discuss large changes before implementation.
 
@@ -16,7 +16,7 @@ Use individual GitHub accounts, not shared logins. Grant the least access needed
 
 As the maintainer group grows, establish a trusted second owner and document recovery and succession arrangements. Never publish recovery codes, signing keys, or private credentials in the public governance repository.
 
-[Ryoku on NixOS](https://github.com/Ryoku-dev/Ryoku-on-NixOS) is the official NixOS port. It lives in this organization, and [aethctl](https://github.com/aethctl) makes and maintains it.
+[Ryoku on NixOS](https://github.com/Ryoku-dev/Ryoku-on-NixOS) is the official NixOS port. It lives in this organization, and [aethctl](https://github.com/aethctl) and [feelyourwarmth](https://github.com/feelyourwarmth) maintain it.
 
 ## Funding and independence
 

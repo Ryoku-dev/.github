@@ -35,8 +35,8 @@
 
 ## Who makes it
 
-- [**neur0map**](https://github.com/neur0map) is the creator and lead developer of Ryoku.
-- [**aethctl**](https://github.com/aethctl) makes the NixOS port, [Ryoku on NixOS](https://github.com/Ryoku-dev/Ryoku-on-NixOS).
+- [**neur0map**](https://github.com/neur0map) is the creator, owner and lead developer of Ryoku, and makes and maintains the Arch, CachyOS, Void and Fedora versions.
+- [**aethctl**](https://github.com/aethctl) and [**feelyourwarmth**](https://github.com/feelyourwarmth) maintain the NixOS port, [Ryoku on NixOS](https://github.com/Ryoku-dev/Ryoku-on-NixOS).
 - [**dodo986**](https://github.com/dodo986) is the top contributor to the [Ryostore](https://github.com/Ryoku-dev/ryostore).
 
 And everyone who has sent a patch, a design or a bug report, [by name](https://github.com/Ryoku-dev/ryoku/blob/main/CREDITS.md).
